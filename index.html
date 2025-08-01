@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+        <!-- Aqui temos o meu nome e minha foto -->
+        <br><br>
+        <div id="cabecalho">
+            <h1>Luane Borges</h1>
+            <br><br>
+            <img src="img/lu.png" alt="Foto de Luane" class="perfil">
+        </div>
+
+        <!-- uma lista para criar nosso menu de navegação -->
+        <ul class="links">
+            <li> <a href="#sobre"> SOBRE MIM </a> </li>
+            <li> <a href="#formacao">FORMAÇÃO </a> </li>
+            <li> <a href="#portifolio"> PORTIFÓLIO </a> </li>
+            <li> <a href="#contato"> CONTATO </a> </li>
+        </ul>
+        
+        <p class="inicio">Seja Bem-vindo(a), esse é o meu portifólio!</p>
+        <br><br>
+        <!-- Aqui falo um pouco sobre mim -->
+        <div id="sobre">
+            <h2>Sobre mim</h2>
+            <br><br>
+            <p class="principal">Sou estudante de TI e uma futura Desenvolvedora Front-end<br>
+            Comecei a estudar tecnologia com um curso de Algoritmos, assim que conclui o curso, decidi me matricular na faculdade de Análise e desenvolvimento de Sistemas<br> onde a cada matéria tem sido um desafio, e tambem um prazer imenso aprender cada vez mais cada conteúdo, estou cada vez mais apaixonada pela área da tecnologia. </p>
+            <p class="principal2">Sou uma pessoa super curiosa, tenho sede de aprendizado, estou sempre buscando novos conhecimentos e buscando aprimorar minhas habilidades. No momento tenho conhecimento em HTML e CSS, Python básico, e estou estudando, por fora da faculdade, Javascript. </p>
+            <br><br><br>
+        </div>
+        
+        <br><br>
+        <!-- Para formação, criei uma div para cada curso -->
+        <div class="estruturaF">
+           <h2 id="formacao">Formação</h2>
+            <div class="faculdade">
+                <h4>Analise e Desenvolvimento de Sistemas</h4> 
+                <p>Formação de ensino superior na faculdade Uninter.</p>
+                <p>Conclusão prevista: outubro de 2027.</p>
+            </div>
+            <div class="curso1">
+                <h4>Curso de Algoritmos</h4>
+                <p>Curso em video - 40horas.</p>
+                <p>Concluído em março de 2025</p>
+            </div>
+            <div class="curso2">
+                <h4>Curso Python Essentials 1</h4> 
+                <p>Cisco Networking Academy </p>
+                <p>Concluído em Julho de 2025.</p>
+            </div>
+        </div>
+        <br><br><br>
+        <!-- Este é um dos projetos que ja fiz, cada um numa DIV. -->
+        <div id="portifolio">
+            <h2>Portifólio</h2>
+            <br><br><br>
+            <div class="links2">
+                <a href="https://luaneb28.github.io/Av.ads/">Projeto: Sobre mim.</a>
+            </div>    
+            <br><br>
+            <div class="links2">
+                <a href="https://luaneb28.github.io/lista-tarefas/">Projeto: Lista de Tarefas.</a>
+            </div>
+            <br><br><br>
+        </div>
+        <!-- Este é um formulario criado para contato -->
+        <div id="contato">
+            <h2>Contato</h2>
+            <br><br>
+            <h4 class="comunicado">Entre em contato:</h4>
+            <form id="form-contato" method="post">
+            <br>
+                <label for="nome">Nome:</label>
+                <br><br>
+                <input type="text" name="nome" placeholder="Digite seu nome" size="50">
+                <br><br><br>
+                <label for="email">Email:</label>
+                <br><br>
+                <input type="text" name="email" placeholder="Digite seu email" size="50">
+                <br><br><br>
+                <label for="mensagem">Mensagem:</label>
+                <br><br>
+                <input type="text" name="mensagem" placeholder="Deixe sua mensagem" size="50">
+                <br><br>
+                <button type="submit">Enviar</button>
+            </form>
+            
+        </div>
+        <br><br><br>
+        <!-- Botao para voltar ao topo do site -->
+        <button id="topo" title="Voltar ao topo">↑</button>
+        <script src="pagina.js"></script>
+</body>
+</html>
